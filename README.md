@@ -1,6 +1,6 @@
 Thank you for using this
 
-Thermal.lua is a esp for roblox, it has a thermal t7 effect usable where it ONLY enhances vision to players, causion this esp does cause lag.
+Thermal.lua is a esp for roblox, it has a thermal t7 effect usable where it ONLY enhances vision to players, this esp does cause lag.
 
 tools.zip is the DDos script require python environment and VS Code
 use site.bat or site.command if you are using an IOS system to start the script. You'll need to paste in the IP or webpage url, link
